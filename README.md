@@ -9,6 +9,6 @@
 ## Team Members
 
 | Name | Role |
-| Natthakamon | Documentation |
-| Member 2 | Frontend |
-| Member 3 | Firmware |
+| Natthakamon | Hacker |
+| Chalida | Hipster |
+| Sasiwimon | Hustler |
