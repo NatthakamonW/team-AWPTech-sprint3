@@ -8,7 +8,6 @@
 
 ## Team Members
 
-| Name | Role |
-| Natthakamon | Hacker |
-| Chalida | Hipster |
-| Sasiwimon | Hustler |
+[Natthakamon  Hacker]
+[Chalida  Hipster]
+[Sasiwimon  Hustler]
